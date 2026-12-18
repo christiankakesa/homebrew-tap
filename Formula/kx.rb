@@ -2,7 +2,6 @@
 class Kx < Formula
   desc "Local tools for AI coding agents, with bounded output and stable exit codes"
   homepage "https://github.com/christiankakesa/kx"
-  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
